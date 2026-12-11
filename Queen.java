@@ -19,8 +19,6 @@ public void m2 (){
 	int i = 4;
 	int s = 3;
 	
-	String name = "java";
-	
 }
 =======
 // JIRA -101
