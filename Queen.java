@@ -1,6 +1,7 @@
 'I love you Queen'
 
 
+<<<<<<< Updated upstream
 
 
 
@@ -19,3 +20,12 @@ public void m2 (){
 	int s = 3;
 	
 }
+=======
+// JIRA -101
+public void ma (){
+	
+	int j = 10;
+	int k = 20
+	
+}
+>>>>>>> Stashed changes
